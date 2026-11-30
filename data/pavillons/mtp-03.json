@@ -26,50 +26,50 @@
   },
   "points": [
     {
-      "nom": "Le grand dôme",
-      "image": "assets/img/galerie/23_grand_dome_de_verre.webp",
-      "position": "0.0103m 0.1145m 0.0507m",
-      "normale": "-0.089m 0.958m -0.274m",
-      "orbite": "20deg 45deg 0.38m",
-      "cible": "0.0103m 0.1m 0.0507m",
+      "nom": "Les grands dômes",
+      "image": "assets/img/galerie/22_domes_de_verre_dans_les_collines.webp",
+      "position": "0.0151m 0.1164m 0.0585m",
+      "normale": "-0.048m 0.988m -0.148m",
+      "orbite": "20deg 48deg 0.6m",
+      "cible": "0.01m 0.09m 0m",
       "onglets": {
         "echelle": {
-          "titre": "Un dôme de 18 m",
-          "texte": "Le plus grand dôme abrite la maison commune du village. Sa coque de verre fait entrer la lumière jusqu’au cœur de la colline.",
+          "titre": "Quatre dômes de 14 à 18 m",
+          "texte": "Chaque dôme est une maison. Le plus grand accueille aussi les repas et les fêtes du village. Seul le haut dépasse de la colline.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Le grand dôme : 18 m de diamètre"
+            "objet": "Le plus grand dôme : 18 m de diamètre"
           }
         },
         "usage": {
-          "titre": "Une maison pour tout le village",
-          "texte": "Repas partagés, ateliers, fêtes : un seul grand lieu commun plutôt qu’une salle dans chaque maison."
+          "titre": "Un toit de verre",
+          "texte": "La coque de verre fait entrer le soleil jusqu’au cœur de la colline : toutes les pièces sont éclairées, sans lampe la journée."
         },
         "message": {
-          "titre": "Faire plus avec moins",
-          "texte": "Et si un lieu partagé valait mieux que plusieurs pièces vides ?"
+          "titre": "Le ciel pour plafond",
+          "texte": "Et si chaque maison laissait voir le ciel depuis l’intérieur ?"
         }
       }
     },
     {
       "nom": "La colline habitée",
       "image": "assets/img/galerie/24_fenetre_dans_la_colline.webp",
-      "position": "0.1488m 0.0926m 0.0483m",
-      "normale": "0.28m 0.219m 0.935m",
-      "orbite": "20deg 65deg 0.38m",
-      "cible": "0.1488m 0.09m 0.0483m",
+      "position": "0.0504m 0.0699m 0.0941m",
+      "normale": "0.719m 0m 0.695m",
+      "orbite": "30deg 60deg 0.22m",
+      "cible": "0.0483m 0.072m 0.092m",
       "onglets": {
         "echelle": {
           "titre": "Sous 1 m de terre",
-          "texte": "Les maisons sont couvertes de terre et d’herbe. Cette couche garde la fraîcheur l’été et la chaleur l’hiver.",
+          "texte": "On entre dans la maison par une ouverture creusée dans la colline. Au-dessus, la terre et l’herbe recouvrent tout.",
           "comparer": {
             "humain": "1,7 m",
             "objet": "La couche de terre : 1 m d’épaisseur"
           }
         },
         "usage": {
-          "titre": "La terre du chantier",
-          "texte": "La terre creusée pour les maisons sert à former les collines. Rien ne part en décharge."
+          "titre": "Une isolation naturelle",
+          "texte": "La terre garde la fraîcheur l’été et la chaleur l’hiver : beaucoup moins de chauffage et de climatisation."
         },
         "message": {
           "titre": "Un toit qui redevient prairie",
@@ -78,28 +78,28 @@
       }
     },
     {
-      "nom": "Le chemin des dômes",
-      "image": "assets/img/galerie/25_domes_et_bassins.webp",
-      "position": "0.0928m 0.0723m 0.0868m",
-      "normale": "0.389m 0.779m 0.492m",
-      "orbite": "40deg 55deg 0.4m",
-      "cible": "0.0928m 0.07m 0.0868m",
+      "nom": "La vie sous le dôme",
+      "image": "assets/img/galerie/23_grand_dome_de_verre.webp",
+      "position": "0.0816m 0.1649m -0.0737m",
+      "normale": "-0.048m 0.988m 0.148m",
+      "orbite": "10deg 42deg 0.22m",
+      "cible": "0.0846m 0.133m -0.0769m",
       "onglets": {
         "echelle": {
-          "titre": "Tout à 1 minute à pied",
-          "texte": "Un seul chemin relie les quatre dômes. Aucun trajet ne dépasse 100 m.",
+          "titre": "Une maison sur deux niveaux",
+          "texte": "Sous le verre, la maison s’étage sur deux niveaux reliés par un escalier en bois.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Le village : 100 m de côté"
+            "objet": "Un étage : 3,3 m de haut"
           }
         },
         "usage": {
-          "titre": "Une rue qui redevient un jardin",
-          "texte": "Pas de route, pas de voiture : le chemin traverse la prairie et l’eau de pluie s’infiltre au lieu de ruisseler."
+          "titre": "Une maison complète",
+          "texte": "Cuisine, salon, chambres : tout y est. Les plantes poussent dedans comme dehors."
         },
         "message": {
-          "titre": "Ralentir la ville",
-          "texte": "Et si un quartier était pensé pour marcher, et pas pour traverser ?"
+          "titre": "Vivre dedans comme dehors",
+          "texte": "Et si habiter à l’intérieur donnait la même sensation que vivre dehors ?"
         }
       }
     }
@@ -118,7 +118,7 @@
     {
       "icone": "circulation",
       "titre": "Circulation",
-      "texte": "Un chemin à pied relie tous les dômes."
+      "texte": "Des entrées creusées dans la colline, un chemin à pied entre les maisons."
     },
     {
       "icone": "message",

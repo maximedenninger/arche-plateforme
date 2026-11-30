@@ -727,7 +727,9 @@ function vueMaquette(p) {
     const [x, y, z] = cible.split(' ').map(parseFloat), r = parseFloat(orbite.split(' ')[2]);
     return `${x}m ${(y - r * k).toFixed(3)}m ${z}m`;
   };
-  const versPoint = i => { const pt = p.points[i]; mv.cameraTarget = decale(pt.cible, pt.orbite, 0.07); mv.cameraOrbit = pt.orbite; };
+  // la maquette a pu tourner toute seule (auto-rotation) : on décale l'angle de la caméra d'autant pour cadrer le bon côté
+  const tourne = o => { const [a, ...r] = o.split(' '); return [`${(parseFloat(a) + mv.turntableRotation * 180 / Math.PI).toFixed(1)}deg`, ...r].join(' '); };
+  const versPoint = i => { const pt = p.points[i], o = tourne(pt.orbite); mv.cameraTarget = decale(pt.cible, o, 0.07); mv.cameraOrbit = o; };
   const versGlobal = () => { mv.cameraTarget = decale(p.vueGlobale.cible, p.vueGlobale.orbite, 0.05); mv.cameraOrbit = p.vueGlobale.orbite; };
   // Android : vraie AR (WebXR) avec les points ; iPhone : vraie AR d'Apple (Quick Look), maquette seule.
   // La vue caméra ne sert qu'en secours, si l'appareil n'a pas d'AR.
