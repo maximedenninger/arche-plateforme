@@ -18,6 +18,7 @@ import { CAT, EVT, initDonnees, lieu as trouveLieu, fiche, galerieSpeculative, c
   statutEvt, evtTries, evtDuLieu, km, distanceTexte, correspond, ics } from './donnees.js';
 import { CARTE as FOND, projeter, FRANCE, VOISINS } from './fond-carte.js';
 import { initDemo, demoPage } from './demo.js';
+import { animerMaquette } from './vivant.js';
 
 const app = document.getElementById('app');
 const ETAPES = 6;
@@ -710,6 +711,7 @@ function vueMaquette(p) {
     document.querySelectorAll('.point').forEach((b, i) => setTimeout(() => b.classList.add('apparait'), 500 + i * 220));
     document.getElementById('charge')?.remove();
     if (mv.canActivateAR) btnAR.hidden = false;
+    try { animerMaquette(mv); } catch (e) { console.warn('maquette vivante', e); }
     rendu();
   });
   mv.addEventListener('error', () => toast('La maquette n’a pas pu se charger. Vérifie ta connexion.'));

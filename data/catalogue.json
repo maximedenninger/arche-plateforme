@@ -58,7 +58,7 @@
       "code": "MTP-03", "ville": "montpellier", "site": "Quartier Antigone", "lat": 43.6080, "lon": 3.8870,
       "titre": "Les dômes sous la colline", "theme": "climat", "statut": "explorable", "porteur": "terre-vive",
       "question": "Et si ce quartier se glissait sous des collines habitées ?", "accroche": "Des maisons sous la prairie, éclairées par des dômes de verre.",
-      "image": "assets/img/pavillon_03.webp", "duree": "5 min", "fiche": "data/pavillons/mtp-03.json"
+      "image": "assets/img/pavillon_03_domes.webp", "duree": "5 min", "fiche": "data/pavillons/mtp-03.json"
     },
     {
       "code": "LYS-01", "ville": "lyon", "site": "Confluence", "lat": 45.7405, "lon": 4.8180,
