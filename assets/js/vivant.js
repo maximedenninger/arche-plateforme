@@ -13,7 +13,7 @@ const VOLEES = 2;           // nombre de groupes d'oiseaux
 const OISEAUX = 5;          // oiseaux par groupe
 const ENVERGURE = 3;        // en mètres réels, volontairement grossie pour être visible sur la maquette
 const TRAINEES = 9;         // traînées de vent blanches dans l'air
-const LARGEUR_TRAINEE = 2.2; // en mètres réels
+const LARGEUR_TRAINEE = 0.45; // en mètres réels
 
 export function animerMaquette(mv) {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -84,16 +84,14 @@ export function animerMaquette(mv) {
     volees.push(groupe);
   }
 
-  // 3. les traînées de vent : des rubans blancs qui s'allument progressivement, avec parfois une boucle
+  // 3. les traînées de vent : de fins rubans blancs qui glissent dans le sens du vent
   const N = 90, L = (x1 - x0) * 0.7;
   const trainees = [];
   for (let k = 0; k < TRAINEES; k++) {
-    const boucle = k % 3 !== 2, R = 4 + Math.random() * 2.5, a = 0.5 + Math.random() * 0.15, b = a + (2 * R) / L;
-    const pts = [], av = [], cote = [], idx = [];
+        const pts = [], av = [], cote = [], idx = [];
     for (let i = 0; i < N; i++) {
       const u = i / (N - 1);
-      let x = u * L, y = Math.sin(u * 5 + k) * 1.5, z = Math.sin(u * 3.1 + k * 1.7) * 5 + Math.sin(u * 7.3 + k) * 1.5;
-      if (boucle && u > a && u < b) { const q = (u - a) / (b - a) * Math.PI * 2; x -= R * Math.sin(q); y += R * (1 - Math.cos(q)) * 0.6; z += R * (1 - Math.cos(q)) * 0.8; }
+      let x = u * L, y = Math.sin(u * 4 + k) * 0.8, z = Math.sin(u * 2.6 + k * 1.7) * 2.2;   // une légère ondulation, pas de boucle
       pts.push([x, y, z]);
     }
     const pos = [];
@@ -119,7 +117,7 @@ export function animerMaquette(mv) {
       sh.fragmentShader = 'uniform float uAv;\nvarying float vT;\nvarying float vS;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
         float queue = uAv - vT;                                        // distance derrière la tête de la traînée
         float f = smoothstep(0.0, 0.04, queue) * (1.0 - smoothstep(0.12, 0.45, queue));
-        diffuseColor.a *= f * sin(vS * 3.14159) * 0.75 * smoothstep(0.06, 0.16, length(vViewPosition));   // s'efface près de la caméra`);
+        diffuseColor.a *= f * sin(vS * 3.14159) * 0.55 * smoothstep(0.06, 0.16, length(vViewPosition));   // s'efface près de la caméra`);
     };
     m.customProgramCacheKey = () => 'arche-trainee';
     const ruban = new Mesh(g, m);
