@@ -738,3 +738,19 @@ body { background:var(--creme); }
 }
 @media (min-width:700px) { .defile { grid-template-columns:repeat(3, 1fr); } }
 @media (min-width:1000px) { .ecran:not(.accueil):not(.large) .liste-evt { grid-template-columns:repeat(2, 1fr); } }
+
+/* mode présentation : bouton « Lecture auto », ordinateur uniquement */
+.demo-btn { display:none; }
+@media (min-width:1000px) and (hover:hover) {
+  .demo-btn { display:flex; align-items:center; gap:10px; position:fixed; right:24px; bottom:24px; z-index:70; height:48px; padding:0 20px 0 16px;
+    border:0; border-radius:999px; background:var(--vert); color:var(--creme); font:600 14px/1 var(--texte); cursor:pointer;
+    box-shadow:0 8px 24px rgba(38,36,31,.25); transition:opacity .3s, transform .2s, background .2s; }
+  .demo-btn:hover { transform:translateY(-2px); }
+  .demo-btn svg { width:18px; height:18px; fill:currentColor; }
+  .demo-btn .i-pause { display:none; }
+  .demo-on .demo-btn { background:var(--jaune); color:var(--encre); opacity:.35; }
+  .demo-on .demo-btn:hover { opacity:1; }
+  .demo-on .demo-btn .i-play { display:none; }
+  .demo-on .demo-btn .i-pause { display:block; }
+  .curseur-cache, .curseur-cache * { cursor:none !important; }
+}

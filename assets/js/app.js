@@ -17,6 +17,7 @@ import { intro, balayage, animer, fondVisible, calme, initParallaxe, initHorizon
 import { CAT, EVT, initDonnees, lieu as trouveLieu, fiche, galerieSpeculative, chiffres, moisAnnee, periode, pastille,
   statutEvt, evtTries, evtDuLieu, km, distanceTexte, correspond, ics } from './donnees.js';
 import { CARTE as FOND, projeter, FRANCE, VOISINS } from './fond-carte.js';
+import { initDemo, demoPage } from './demo.js';
 
 const app = document.getElementById('app');
 const ETAPES = 6;
@@ -891,7 +892,9 @@ async function route() {
   }
   fondVisible(!app.querySelector('.vision'));
   animer(app);
+  demoPage();
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-menu]')) ouvrirMenu(); });
 addEventListener('hashchange', route);
+initDemo();
 route();
