@@ -52,7 +52,7 @@ La page « Accueillir ARCHE » affiche un bouton « Écrire à l'équipe » dès
 
 ## Maquettes 3D provisoires
 
-Les fichiers `models/pavillon_01.glb`, `pavillon_02.glb` et `pavillon_03.glb` sont pour l'instant un cube posé sur un socle de 40 cm, en attendant les vrais modèles.
+Les fichiers `models/pavillon_01.glb` et `pavillon_02.glb` sont pour l'instant un cube posé sur un socle de 40 cm, en attendant les vrais modèles. `pavillon_03.glb` est le vrai modèle (village de dômes, compressé en Draco, ramené à un socle de 40 cm soit le 1/260). Le décodeur Draco est dans `assets/vendor/draco/`, le site fonctionne donc sans internet.
 Pour mettre un vrai modèle : exporter depuis Blender en `.glb` (Y vers le haut), socle de 40 cm de côté centré sur l'origine, puis remplacer le fichier du même nom.
 Ensuite, ajuster dans `data/pavillons/mtp-0X.json` la `position` et la `normale` de chacun des 3 points d'intérêt (en mètres, dans le repère du modèle), ainsi que `vueGlobale`.
 

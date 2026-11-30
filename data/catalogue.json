@@ -56,8 +56,8 @@
     },
     {
       "code": "MTP-03", "ville": "montpellier", "site": "Quartier Antigone", "lat": 43.6080, "lon": 3.8870,
-      "titre": "Le village de terre", "theme": "matiere", "statut": "explorable", "porteur": "terre-vive",
-      "question": "Et si ce quartier était bâti avec sa propre terre ?", "accroche": "Construire avec la terre du chantier.",
+      "titre": "Les dômes sous la colline", "theme": "climat", "statut": "explorable", "porteur": "terre-vive",
+      "question": "Et si ce quartier se glissait sous des collines habitées ?", "accroche": "Des maisons sous la prairie, éclairées par des dômes de verre.",
       "image": "assets/img/pavillon_03.webp", "duree": "5 min", "fiche": "data/pavillons/mtp-03.json"
     },
     {

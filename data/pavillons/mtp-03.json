@@ -1,101 +1,101 @@
 {
   "code": "MTP-03",
   "modele": "models/pavillon_03.glb",
-  "echelleMaquette": "1/200",
+  "echelleMaquette": "1/260",
   "galerie": [
     {
-      "image": "assets/img/galerie/13_village_de_domes_en_terre.webp",
-      "legende": "Un village de dômes en terre crue"
+      "image": "assets/img/galerie/22_domes_de_verre_dans_les_collines.webp",
+      "legende": "Des dômes de verre posés dans les collines"
     },
     {
-      "image": "assets/img/galerie/14_domes_en_terre_crue.webp",
-      "legende": "Des murs épais qui gardent la fraîcheur"
+      "image": "assets/img/galerie/23_grand_dome_de_verre.webp",
+      "legende": "Le verre fait entrer la lumière sous la terre"
     },
     {
-      "image": "assets/img/galerie/15_habitat_semi_enterre.webp",
-      "legende": "Des maisons à moitié enterrées"
+      "image": "assets/img/galerie/24_fenetre_dans_la_colline.webp",
+      "legende": "Des fenêtres ouvertes dans la colline"
     },
     {
-      "image": "assets/img/galerie/16_entree_d_une_maison_en_terre.webp",
-      "legende": "Une entrée sous un toit planté"
+      "image": "assets/img/galerie/25_domes_et_bassins.webp",
+      "legende": "L’eau de pluie remplit des bassins entre les maisons"
     }
   ],
   "vueGlobale": {
-    "orbite": "35deg 65deg 1.1m",
-    "cible": "0m 0.13m 0m"
+    "orbite": "20deg 52deg 0.95m",
+    "cible": "0m 0.06m 0m"
   },
   "points": [
     {
       "nom": "Le grand dôme",
-      "image": "assets/img/galerie/14_domes_en_terre_crue.webp",
-      "position": "-0.06m 0.26m 0.04m",
-      "normale": "0m 1m 0m",
-      "orbite": "25deg 45deg 0.75m",
-      "cible": "-0.06m 0.26m 0.04m",
+      "image": "assets/img/galerie/23_grand_dome_de_verre.webp",
+      "position": "0.0103m 0.1145m 0.0507m",
+      "normale": "-0.089m 0.958m -0.274m",
+      "orbite": "20deg 45deg 0.38m",
+      "cible": "0.0103m 0.1m 0.0507m",
       "onglets": {
         "echelle": {
-          "titre": "Un dôme de 30 m",
-          "texte": "Le grand dôme accueille la salle commune du village. Il est construit sans béton, en terre crue.",
+          "titre": "Un dôme de 18 m",
+          "texte": "Le plus grand dôme abrite la maison commune du village. Sa coque de verre fait entrer la lumière jusqu’au cœur de la colline.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Le grand dôme : 30 m de diamètre"
+            "objet": "Le grand dôme : 18 m de diamètre"
           }
         },
         "usage": {
-          "titre": "Une salle pour tout le quartier",
-          "texte": "Marché le matin, cinéma le soir : un seul lieu partagé plutôt que dix bâtiments."
+          "titre": "Une maison pour tout le village",
+          "texte": "Repas partagés, ateliers, fêtes : un seul grand lieu commun plutôt qu’une salle dans chaque maison."
         },
         "message": {
           "titre": "Faire plus avec moins",
-          "texte": "Et si un bâtiment partagé valait mieux que plusieurs bâtiments vides ?"
+          "texte": "Et si un lieu partagé valait mieux que plusieurs pièces vides ?"
         }
       }
     },
     {
-      "nom": "Murs en pisé",
-      "image": "assets/img/galerie/16_entree_d_une_maison_en_terre.webp",
-      "position": "0.04m 0.15m 0.12m",
-      "normale": "0m 0m 1m",
-      "orbite": "10deg 75deg 0.75m",
-      "cible": "0.04m 0.15m 0.12m",
+      "nom": "La colline habitée",
+      "image": "assets/img/galerie/24_fenetre_dans_la_colline.webp",
+      "position": "0.1488m 0.0926m 0.0483m",
+      "normale": "0.28m 0.219m 0.935m",
+      "orbite": "20deg 65deg 0.38m",
+      "cible": "0.1488m 0.09m 0.0483m",
       "onglets": {
         "echelle": {
-          "titre": "50 cm d’épaisseur",
-          "texte": "Les murs en terre tassée sont épais : ils gardent la fraîcheur l’été et la chaleur l’hiver.",
+          "titre": "Sous 1 m de terre",
+          "texte": "Les maisons sont couvertes de terre et d’herbe. Cette couche garde la fraîcheur l’été et la chaleur l’hiver.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Un mur en pisé : 50 cm d’épaisseur"
+            "objet": "La couche de terre : 1 m d’épaisseur"
           }
         },
         "usage": {
           "titre": "La terre du chantier",
-          "texte": "On creuse les fondations, et la terre retirée devient les murs. Rien ne part en décharge."
+          "texte": "La terre creusée pour les maisons sert à former les collines. Rien ne part en décharge."
         },
         "message": {
-          "titre": "Un matériau sous nos pieds",
-          "texte": "Et si le meilleur matériau de construction était déjà sur place ?"
+          "titre": "Un toit qui redevient prairie",
+          "texte": "Et si chaque maison rendait au sol la place qu’elle lui prend ?"
         }
       }
     },
     {
-      "nom": "Cour et chemins",
-      "image": "assets/img/galerie/15_habitat_semi_enterre.webp",
-      "position": "0.12m 0.08m -0.03m",
-      "normale": "1m 0m 0m",
-      "orbite": "90deg 78deg 0.75m",
-      "cible": "0.12m 0.08m -0.03m",
+      "nom": "Le chemin des dômes",
+      "image": "assets/img/galerie/25_domes_et_bassins.webp",
+      "position": "0.0928m 0.0723m 0.0868m",
+      "normale": "0.389m 0.779m 0.492m",
+      "orbite": "40deg 55deg 0.4m",
+      "cible": "0.0928m 0.07m 0.0868m",
       "onglets": {
         "echelle": {
           "titre": "Tout à 1 minute à pied",
-          "texte": "Les dômes se regroupent autour d’une cour. Aucun trajet ne dépasse 100 m.",
+          "texte": "Un seul chemin relie les quatre dômes. Aucun trajet ne dépasse 100 m.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "La cour : 20 m de large"
+            "objet": "Le village : 100 m de côté"
           }
         },
         "usage": {
           "titre": "Une rue qui redevient un jardin",
-          "texte": "Les chemins de terre battue remplacent l’asphalte : l’eau de pluie s’infiltre au lieu de ruisseler."
+          "texte": "Pas de route, pas de voiture : le chemin traverse la prairie et l’eau de pluie s’infiltre au lieu de ruisseler."
         },
         "message": {
           "titre": "Ralentir la ville",
@@ -108,22 +108,22 @@
     {
       "icone": "echelle",
       "titre": "Échelle",
-      "texte": "Des dômes de 13 à 30 m de diamètre."
+      "texte": "Quatre dômes de 14 à 18 m de diamètre."
     },
     {
       "icone": "habitat",
       "titre": "Matière",
-      "texte": "Des murs en terre crue, sans béton."
+      "texte": "La terre isole, le verre apporte la lumière."
     },
     {
       "icone": "circulation",
       "titre": "Circulation",
-      "texte": "Tout le village se traverse à pied."
+      "texte": "Un chemin à pied relie tous les dômes."
     },
     {
       "icone": "message",
       "titre": "Message",
-      "texte": "Et si on construisait avec ce qui est déjà là ?"
+      "texte": "Et si la ville rendait son toit à la nature ?"
     }
   ]
 }
