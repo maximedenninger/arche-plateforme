@@ -50,6 +50,12 @@ Ajouter une entrée dans `evenements.json` avec un `slug` unique, les dates `deb
 
 La page « Accueillir ARCHE » affiche un bouton « Écrire à l'équipe » dès que `"contact"` est rempli en haut de `catalogue.json` (par exemple `"contact": "bonjour@exemple.fr"`). Tant qu'il est vide, le bouton indique que le formulaire arrive bientôt.
 
+## Maquettes 3D provisoires
+
+Les fichiers `models/pavillon_01.glb`, `pavillon_02.glb` et `pavillon_03.glb` sont pour l'instant un cube posé sur un socle de 40 cm, en attendant les vrais modèles.
+Pour mettre un vrai modèle : exporter depuis Blender en `.glb` (Y vers le haut), socle de 40 cm de côté centré sur l'origine, puis remplacer le fichier du même nom.
+Ensuite, ajuster dans `data/pavillons/mtp-0X.json` la `position` et la `normale` de chacun des 3 points d'intérêt (en mètres, dans le repère du modèle), ainsi que `vueGlobale`.
+
 ## Ce qui reste sur le téléphone du visiteur
 
 Rien n'est envoyé nulle part : pas de compte, pas de statistiques. Seuls sont gardés sur l'appareil la progression des visites, les lieux « suivis » et, si le visiteur l'accepte, sa position pour trier les lieux par distance (jamais enregistrée).

@@ -646,3 +646,95 @@ body { background:var(--creme); }
 .menu-sous { font:600 11px/1 var(--texte); letter-spacing:.16em; text-transform:uppercase; color:var(--jaune); margin:0 0 4px; }
 .menu-liste li a { padding-left:0 !important; gap:10px; }
 .menu-liste .code { color:var(--jaune); width:56px; flex:none; }
+
+/* =========================================================================
+   RESPONSIVE : tablette (700 px et plus) et ordinateur (1000 px et plus)
+   ========================================================================= */
+/* la carte de France ne déborde plus sur les textes et les boutons */
+.france svg { overflow:hidden; }
+.france { overflow:hidden; }
+.nav-large { display:none; }
+
+@media (hover:hover) {
+  .carte { transition:border-color .2s, box-shadow .2s, transform .2s; }
+  .carte:hover { border-color:var(--vert); box-shadow:0 10px 30px rgba(38,36,31,.10); }
+  .carte:hover .carte-img img { transform:scale(1.04); }
+  .btn:hover { filter:brightness(1.06); }
+  .btn--contour:hover { background:var(--creme2); }
+  .lien-fleche:hover, .nav-large a:hover { color:var(--vert); text-decoration-color:var(--jaune); }
+  .pin:hover { transform:translate(-50%,-50%) scale(1.15); }
+}
+
+@media (min-width:700px) {
+  :root { --m:32px; }
+  .ecran { max-width:720px; }
+  .ecran.large, .ecran.accueil { max-width:1120px; }
+  .titre { font-size:clamp(38px, 5vw, 54px); }
+  .titre-2 { font-size:clamp(26px, 3vw, 34px); }
+  .texte { font-size:17px; }
+  .bloc { padding:64px 0 12px; }
+  /* cartes en grille au lieu du défilement horizontal */
+  .defile { display:grid; grid-template-columns:repeat(2, 1fr); gap:20px; overflow:visible; margin:0; padding:0; }
+  .defile > .carte { flex:none; }
+  .liste-lieux, .liste-evt { grid-template-columns:repeat(2, 1fr); gap:14px; }
+  .liste-lieux .carte + .carte, .liste-evt .carte + .carte { margin-top:0; }
+  .rang-btn { grid-template-columns:auto auto; justify-content:start; }
+  .rang-btn .btn, .hero-actions .btn, .final .btn { width:auto; padding:0 28px; }
+  .hero-actions { display:flex; gap:12px; flex-wrap:wrap; }
+  .hero-actions .btn + .btn { margin-top:0; }
+  .final { padding:40px 44px; }
+  .final .texte { max-width:34em; }
+  .chiffres b { font-size:60px; }
+  .chiffres span { font-size:14px; }
+  .h-panneau { flex-basis:min(56vw, 440px); }
+}
+
+@media (min-width:1000px) {
+  :root { --m:48px; }
+  .ecran { max-width:780px; }
+  /* barre du haut : liens visibles, toujours présente */
+  .nav-large { display:flex; gap:28px; align-items:center; }
+  .nav-large a { font:600 14px/1 var(--texte); color:var(--vert); text-decoration:underline; text-decoration-color:transparent; text-underline-offset:6px; text-decoration-thickness:2px; transition:color .2s, text-decoration-color .2s; }
+  .burger { display:none !important; }
+  .barre { grid-template-columns:var(--toucher) auto 1fr; margin:0 0 10px; }
+  .barre .logo-lien-barre { justify-self:start; margin-left:8px; }
+  .barre .nav-large { justify-self:end; }
+  .barre-accueil { opacity:1; transform:none; pointer-events:auto; padding:18px var(--m); }
+  .barre-accueil:not(.visible) .nav-large a { color:var(--creme); text-shadow:0 1px 8px rgba(0,0,0,.45); }
+  .barre-accueil:not(.visible) .logo-c.clair { opacity:1; }
+  .barre-accueil .logo-lien, .barre-accueil .logo-c { height:24px; }
+  /* hero */
+  .hero-texte { left:0; right:auto; max-width:min(780px, 62vw); padding-left:var(--m); bottom:96px; }
+  .hero-texte .titre { font-size:clamp(48px, 5.4vw, 76px); }
+  .defiler { bottom:28px; }
+  /* accueil en deux colonnes */
+  #projet { display:grid; grid-template-columns:1.25fr 1fr; column-gap:64px; align-items:end; }
+  #projet > .surtitre, #projet > .titre { grid-column:1 / -1; }
+  #projet > .titre { max-width:16em; }
+  #projet > .texte { grid-column:1; }
+  #projet > .chiffres { grid-column:2; grid-row:3 / span 2; align-self:start; margin-top:6px; }
+  #carte { display:grid; grid-template-columns:minmax(300px, 1fr) 1.3fr; column-gap:64px; align-items:center; }
+  #carte > .surtitre, #carte > .titre-2, #carte > .texte, #carte > .rang-btn { grid-column:1; }
+  #carte > .france { grid-column:2; grid-row:1 / span 4; margin:0; max-width:none; }
+  #carte > .rang-btn { margin-top:6px; }
+  .defile { grid-template-columns:repeat(3, 1fr); }
+  .liste-evt { grid-template-columns:repeat(3, 1fr); }
+  .liste-lieux { grid-template-columns:repeat(2, 1fr); }
+  /* les sections horizontales deviennent des grilles : tout tient à l'écran */
+  .horizontal { height:auto !important; margin:0; border-radius:2px; }
+  .horizontal .h-collant { position:static; height:auto; padding:64px 0 40px; }
+  .horizontal .h-piste { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:20px; transform:none !important; padding:0; }
+  .horizontal .h-tete { padding:0; }
+  .horizontal .h-panneau { flex:none; }
+  .horizontal .h-panneau img { height:220px; }
+  .horizontal .h-barre { display:none; }
+  .horizontal.sombre { margin:0; padding:0; box-shadow:0 0 0 100vmax var(--vert); clip-path:inset(0 -100vmax); }
+  .h-texte h3 { padding-right:28px; }
+  .final { display:grid; grid-template-columns:1.4fr auto; column-gap:48px; align-items:end; padding:48px 56px; }
+  .final > * { grid-column:1; }
+  .final .btn { grid-column:2; grid-row:1 / span 3; align-self:center; }
+  /* visionneuse 3D : le panneau reste une colonne lisible */
+  .panneau { left:auto; right:24px; bottom:24px; width:420px; border-radius:2px; padding-bottom:22px; }
+}
+@media (min-width:700px) { .defile { grid-template-columns:repeat(3, 1fr); } }
+@media (min-width:1000px) { .ecran:not(.accueil):not(.large) .liste-evt { grid-template-columns:repeat(2, 1fr); } }

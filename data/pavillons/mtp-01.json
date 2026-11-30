@@ -21,17 +21,17 @@
     }
   ],
   "vueGlobale": {
-    "orbite": "35deg 68deg 1.09m",
-    "cible": "0m 0.15m 0m"
+    "orbite": "35deg 65deg 1.1m",
+    "cible": "0m 0.13m 0m"
   },
   "points": [
     {
       "nom": "Jardins suspendus",
       "image": "assets/img/galerie/01_tours_vegetales_et_cascades.webp",
-      "position": "-0.13m 0.222m -0.06m",
+      "position": "-0.06m 0.26m 0.04m",
       "normale": "0m 1m 0m",
-      "orbite": "20deg 55deg 0.61m",
-      "cible": "-0.09m 0.22m -0.04m",
+      "orbite": "25deg 45deg 0.75m",
+      "cible": "-0.06m 0.26m 0.04m",
       "onglets": {
         "echelle": {
           "titre": "Une île grande comme un quartier",
@@ -54,10 +54,10 @@
     {
       "nom": "Passerelles",
       "image": "assets/img/galerie/03_passerelles_suspendues.webp",
-      "position": "0.005m 0.2m -0.003m",
-      "normale": "0m 1m 0m",
-      "orbite": "80deg 62deg 0.65m",
-      "cible": "0.005m 0.2m 0m",
+      "position": "0.04m 0.15m 0.12m",
+      "normale": "0m 0m 1m",
+      "orbite": "10deg 75deg 0.75m",
+      "cible": "0.04m 0.15m 0.12m",
       "onglets": {
         "echelle": {
           "titre": "400 m entre deux îles",
@@ -80,10 +80,10 @@
     {
       "nom": "Le sol libéré",
       "image": "assets/img/galerie/11_cascades_entre_les_iles.webp",
-      "position": "0.12m 0.045m -0.12m",
-      "normale": "0m 1m 0m",
-      "orbite": "120deg 75deg 0.72m",
-      "cible": "0.08m 0.06m -0.08m",
+      "position": "0.12m 0.08m -0.03m",
+      "normale": "1m 0m 0m",
+      "orbite": "90deg 78deg 0.75m",
+      "cible": "0.12m 0.08m -0.03m",
       "onglets": {
         "echelle": {
           "titre": "Toute la place rendue à la forêt",

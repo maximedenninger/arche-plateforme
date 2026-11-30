@@ -21,17 +21,17 @@
     }
   ],
   "vueGlobale": {
-    "orbite": "30deg 55deg 0.94m",
-    "cible": "0m 0.02m 0m"
+    "orbite": "35deg 65deg 1.1m",
+    "cible": "0m 0.13m 0m"
   },
   "points": [
     {
       "nom": "Le grand dôme",
       "image": "assets/img/galerie/14_domes_en_terre_crue.webp",
-      "position": "0m 0.06m 0.01m",
+      "position": "-0.06m 0.26m 0.04m",
       "normale": "0m 1m 0m",
-      "orbite": "25deg 50deg 0.48m",
-      "cible": "0m 0.03m 0.01m",
+      "orbite": "25deg 45deg 0.75m",
+      "cible": "-0.06m 0.26m 0.04m",
       "onglets": {
         "echelle": {
           "titre": "Un dôme de 30 m",
@@ -54,10 +54,10 @@
     {
       "nom": "Murs en pisé",
       "image": "assets/img/galerie/16_entree_d_une_maison_en_terre.webp",
-      "position": "0.1m 0.022m -0.022m",
+      "position": "0.04m 0.15m 0.12m",
       "normale": "0m 0m 1m",
-      "orbite": "100deg 70deg 0.43m",
-      "cible": "0.1m 0.02m -0.06m",
+      "orbite": "10deg 75deg 0.75m",
+      "cible": "0.04m 0.15m 0.12m",
       "onglets": {
         "echelle": {
           "titre": "50 cm d’épaisseur",
@@ -80,10 +80,10 @@
     {
       "nom": "Cour et chemins",
       "image": "assets/img/galerie/15_habitat_semi_enterre.webp",
-      "position": "-0.045m 0.025m 0.03m",
-      "normale": "0m 1m 0m",
-      "orbite": "-60deg 58deg 0.51m",
-      "cible": "-0.04m 0.02m 0.03m",
+      "position": "0.12m 0.08m -0.03m",
+      "normale": "1m 0m 0m",
+      "orbite": "90deg 78deg 0.75m",
+      "cible": "0.12m 0.08m -0.03m",
       "onglets": {
         "echelle": {
           "titre": "Tout à 1 minute à pied",

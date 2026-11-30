@@ -35,7 +35,7 @@ function barre(retour, droite = '') {
   return `<header class="barre">
     ${retour ? `<a class="btn-icone" href="${retour}" aria-label="Retour">${ic('retour')}</a>` : '<span></span>'}
     <a href="#/" class="logo-lien-barre" aria-label="ARCHE, accueil">${logo()}</a>
-    ${droite || burger()}
+    ${droite ? droite : navLarge() + burger()}
   </header>`;
 }
 function progression(n) {
@@ -147,6 +147,7 @@ function ouvrirMenu() {
   addEventListener('keydown', function esc_(e) { if (e.key === 'Escape') { ferme(); removeEventListener('keydown', esc_); } });
   document.body.appendChild(m); document.body.classList.add('menu-ouvert');
 }
+const navLarge = () => `<nav class="nav-large" aria-label="Navigation principale"><a href="#/explorer">Explorer</a><a href="#/carte">Carte</a><a href="#/evenements">Événements</a><a href="#/accueillir">Accueillir ARCHE</a><a href="#/a-propos">La démarche</a></nav>`;
 const burger = (clair = false) => `<button class="btn-icone burger ${clair ? 'sur-image' : ''}" data-menu aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>`;
 
 /* ---------------------------------------------------------------- briques réutilisées */
@@ -205,7 +206,7 @@ function vueAccueil() {
   app.innerHTML = `
   <header class="barre-accueil" id="barreAccueil">
     <a href="#/" class="logo-lien" aria-label="ARCHE, accueil">${logo('logo-c clair', true)}${logo('logo-c fonce')}</a>
-    ${burger(true)}
+    ${navLarge()}${burger(true)}
   </header>
   <section class="hero-par" id="hero" aria-label="ARCHE">
     <div class="couches" aria-hidden="true">
