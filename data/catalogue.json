@@ -44,9 +44,9 @@
   "lieux": [
     {
       "code": "MTP-01", "ville": "montpellier", "site": "Place de la Comédie", "lat": 43.6085, "lon": 3.8800,
-      "titre": "La ville au-dessus des nuages", "theme": "sol", "statut": "explorable", "porteur": "hors-sol",
-      "question": "Et si cette place s’élevait au-dessus des nuages ?", "accroche": "Des quartiers suspendus pour laisser tout le sol à la forêt.",
-      "image": "assets/img/pavillon_01.webp", "duree": "5 min", "fiche": "data/pavillons/mtp-01.json"
+      "titre": "La tour-jardin", "theme": "sol", "statut": "explorable", "porteur": "hors-sol",
+      "question": "Et si cette place poussait vers le ciel comme une plante ?", "accroche": "Une tour couverte de jardins, pour laisser tout le sol à la nature.",
+      "image": "assets/img/pavillon_01_tour.webp", "duree": "5 min", "fiche": "data/pavillons/mtp-01.json"
     },
     {
       "code": "MTP-02", "ville": "montpellier", "site": "Jardin des Plantes", "lat": 43.6150, "lon": 3.8720,

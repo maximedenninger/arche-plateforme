@@ -1,105 +1,105 @@
 {
   "code": "MTP-01",
   "modele": "models/pavillon_01.glb",
-  "echelleMaquette": "1/2 000",
+  "echelleMaquette": "1/1 000",
   "galerie": [
     {
-      "image": "assets/img/galerie/10_au_dessus_des_nuages.webp",
-      "legende": "Des îles habitées au-dessus de la mer de nuages"
+      "image": "assets/img/galerie/26_tour_couverte_de_jardins.webp",
+      "legende": "Une tour couverte de jardins, face à la mer"
     },
     {
-      "image": "assets/img/galerie/09_iles_volantes_habitees.webp",
-      "legende": "Chaque île porte un quartier entier"
+      "image": "assets/img/galerie/27_palmiers_au_sommet.webp",
+      "legende": "Des palmiers poussent jusqu’au sommet"
     },
     {
-      "image": "assets/img/galerie/11_cascades_entre_les_iles.webp",
-      "legende": "L’eau tombe des îles et arrose la forêt"
+      "image": "assets/img/galerie/28_pied_de_la_tour.webp",
+      "legende": "Au pied de la tour, le sol reste un parc"
     },
     {
-      "image": "assets/img/galerie/03_passerelles_suspendues.webp",
-      "legende": "Des passerelles relient les îles à pied"
+      "image": "assets/img/galerie/29_rubans_vegetaux.webp",
+      "legende": "Des rubans plantés s’enroulent autour des étages"
     }
   ],
   "vueGlobale": {
-    "orbite": "35deg 65deg 1.1m",
-    "cible": "0m 0.13m 0m"
+    "orbite": "20deg 78deg 1.3m",
+    "cible": "0m 0.22m 0m"
   },
   "points": [
     {
-      "nom": "Jardins suspendus",
-      "image": "assets/img/galerie/01_tours_vegetales_et_cascades.webp",
-      "position": "-0.06m 0.26m 0.04m",
+      "nom": "Les rubans verts",
+      "image": "assets/img/galerie/29_rubans_vegetaux.webp",
+      "position": "0.0484m 0.1839m 0.0255m",
+      "normale": "0.766m 0.186m 0.615m",
+      "orbite": "51deg 75deg 0.35m",
+      "cible": "0.045m 0.18m 0.022m",
+      "onglets": {
+        "echelle": {
+          "titre": "Des jardins qui grimpent",
+          "texte": "De longs rubans couverts de plantes s’enroulent autour de la tour, du sol jusqu’au sommet.",
+          "comparer": {
+            "humain": "1,7 m",
+            "objet": "La tour : 390 m, plus haute que la tour Eiffel"
+          }
+        },
+        "usage": {
+          "titre": "Une forêt à la verticale",
+          "texte": "Les plantes font de l’ombre aux façades, rafraîchissent l’air et accueillent oiseaux et insectes à chaque étage."
+        },
+        "message": {
+          "titre": "Pousser comme une plante",
+          "texte": "Et si un bâtiment grandissait comme un arbre, en offrant de l’ombre et un abri ?"
+        }
+      }
+    },
+    {
+      "nom": "Les jardins suspendus",
+      "image": "assets/img/galerie/27_palmiers_au_sommet.webp",
+      "position": "-0.014m 0.311m -0.0063m",
       "normale": "0m 1m 0m",
-      "orbite": "25deg 45deg 0.75m",
-      "cible": "-0.06m 0.26m 0.04m",
+      "orbite": "20deg 45deg 0.3m",
+      "cible": "-0.014m 0.3m -0.006m",
       "onglets": {
         "echelle": {
-          "titre": "Une île grande comme un quartier",
-          "texte": "Chaque île mesure environ 300 m de large, soit la taille d’un quartier de 2 000 habitants. Sur la maquette, elle tient dans la main.",
+          "titre": "Un jardin à chaque étape",
+          "texte": "La tour est faite de trois volumes empilés. Le toit de chacun est un jardin, à 100, 200 et 290 m de haut.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Une île : 300 m, soit trois terrains de football"
+            "objet": "Un volume : environ 100 m de haut"
           }
         },
         "usage": {
-          "titre": "Habiter en terrasses",
-          "texte": "Les logements sont empilés en dalles qui tournent légèrement. Chaque étage a son jardin et reçoit le soleil."
+          "titre": "Des parcs dans le ciel",
+          "texte": "Ces toits plantés de palmiers sont des lieux communs : on s’y promène, on s’y retrouve, on y voit la mer."
         },
         "message": {
-          "titre": "Et si on vivait plus haut ?",
-          "texte": "Monter la ville, c’est rendre la place au vivant en dessous. La question : jusqu’où sommes-nous prêts à quitter le sol ?"
+          "titre": "La nature à tous les étages",
+          "texte": "Et si chaque habitant avait un jardin à quelques pas, même tout en haut ?"
         }
       }
     },
     {
-      "nom": "Passerelles",
-      "image": "assets/img/galerie/03_passerelles_suspendues.webp",
-      "position": "0.04m 0.15m 0.12m",
-      "normale": "0m 0m 1m",
-      "orbite": "10deg 75deg 0.75m",
-      "cible": "0.04m 0.15m 0.12m",
+      "nom": "Le sol rendu à la nature",
+      "image": "assets/img/galerie/28_pied_de_la_tour.webp",
+      "position": "-0.0728m 0.0175m 0.0544m",
+      "normale": "-0.34m 0.789m 0.512m",
+      "orbite": "326deg 62deg 0.4m",
+      "cible": "-0.06m 0.03m 0.04m",
       "onglets": {
         "echelle": {
-          "titre": "400 m entre deux îles",
-          "texte": "Les passerelles relient les îles à pied ou à vélo, en 5 minutes de marche.",
+          "titre": "Une île de 300 m",
+          "texte": "Toute la ville tient dans la tour : autour, l’île reste un grand parc bordé de plage, avec un simple chemin pour en faire le tour.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Une passerelle : 400 m de long"
+            "objet": "L’île : 300 m de large"
           }
         },
         "usage": {
-          "titre": "Se déplacer sans voiture",
-          "texte": "Pas de routes : on circule par des passerelles légères, éclairées le soir comme des fils de lumière."
+          "titre": "Un parc ouvert à tous",
+          "texte": "Pas de parking, pas de route : on s’y promène sous les palmiers, on va à la plage, la végétation pousse librement."
         },
         "message": {
-          "titre": "Relier plutôt que bétonner",
-          "texte": "Une ville peut-elle fonctionner avec des liens plutôt qu’avec des routes ?"
-        }
-      }
-    },
-    {
-      "nom": "Le sol libéré",
-      "image": "assets/img/galerie/11_cascades_entre_les_iles.webp",
-      "position": "0.12m 0.08m -0.03m",
-      "normale": "1m 0m 0m",
-      "orbite": "90deg 78deg 0.75m",
-      "cible": "0.12m 0.08m -0.03m",
-      "onglets": {
-        "echelle": {
-          "titre": "Toute la place rendue à la forêt",
-          "texte": "Sous les îles, toute la place redevient un sol vivant, que personne ne piétine.",
-          "comparer": {
-            "humain": "1,7 m",
-            "objet": "Les îles : 400 m au-dessus du sol, plus haut que la tour Eiffel"
-          }
-        },
-        "usage": {
-          "titre": "Une forêt sous la ville",
-          "texte": "Les cascades arrosent le sol et rafraîchissent l’air. La nature reprend le dessous, au sens propre."
-        },
-        "message": {
-          "titre": "Et si le sol n’était plus à nous ?",
-          "texte": "Ce pavillon pose une question simple : à qui doit appartenir le sol d’une ville ?"
+          "titre": "Construire moins de sol",
+          "texte": "Et si on empilait la ville pour laisser le sol libre ?"
         }
       }
     }
@@ -108,22 +108,23 @@
     {
       "icone": "echelle",
       "titre": "Échelle",
-      "texte": "Chaque île a la taille d’un quartier."
+      "texte": "Une tour de 390 m, sur une île de 300 m."
     },
     {
       "icone": "circulation",
       "titre": "Circulation",
-      "texte": "Des passerelles relient les îles, sans voiture."
+      "texte": "Des rubans plantés montent en spirale autour de la tour."
     },
     {
       "icone": "usages",
       "titre": "Usages",
-      "texte": "On habite en hauteur, la forêt reste libre en bas."
+      "texte": "On habite en hauteur, le sol reste un parc ouvert à tous."
     },
     {
       "icone": "message",
       "titre": "Message",
       "texte": "Et si on rendait le sol à la nature ?"
     }
-  ]
+  ],
+  "socle": "30 cm"
 }

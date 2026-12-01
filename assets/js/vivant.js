@@ -7,7 +7,7 @@
    Les mouvements sont coupés si la personne a demandé « réduire les animations ».
    ========================================================================= */
 
-const FEUILLAGE = /^(feuillage|buisson)/i;   // noms des matériaux qui bougent au vent
+const FEUILLAGE = /(feuillage|buisson|palme feuille)/i;   // noms des matériaux qui bougent au vent
 const VENT = 0.3;          // amplitude du vent, en mètres (échelle réelle du modèle)
 const VOLEES = 2;           // nombre de groupes d'oiseaux
 const OISEAUX = 5;          // oiseaux par groupe
@@ -50,23 +50,31 @@ export function animerMaquette(mv) {
   if (!feuille) return;   // modèle sans végétation (cube provisoire) : on ne fait rien
 
   // 2. les oiseaux, construits avec les classes three.js déjà chargées par le visualiseur
-  const parent = feuille.parent;
+  // le conteneur = le nœud qui met le modèle à l'échelle de la maquette ; on y travaille en mètres réels
+  let parent = feuille.parent;
+  for (let o = feuille.parent; o && o !== scene; o = o.parent) if (o.scale.x < 0.1) { parent = o; break; }
   const Mesh = feuille.constructor, Objet = Object.getPrototypeOf(Mesh.prototype).constructor;
   const Geo = feuille.geometry.constructor, Attr = feuille.geometry.attributes.position.constructor;
-  const Mat = [].concat(feuille.material)[0].constructor;
+  const Mat = [].concat(feuille.material)[0].constructor, Mat4 = feuille.matrix.constructor;
 
-  // étendue du site, dans le repère du modèle (mètres)
-  let x0 = Infinity, x1 = -Infinity, z0 = Infinity, z1 = -Infinity, haut = -Infinity;
-  parent.children.forEach(c => {
-    if (!c.geometry) return;
+  // étendue du site, dans le repère du conteneur (mètres)
+  let x0 = Infinity, x1 = -Infinity, z0 = Infinity, z1 = -Infinity, haut = -Infinity, bas = Infinity;
+  parent.updateMatrixWorld(true);
+  const inv = new Mat4().copy(parent.matrixWorld).invert(), rel = new Mat4();
+  parent.traverse(c => {
+    if (!c.isMesh) return;
     c.geometry.boundingBox || c.geometry.computeBoundingBox();
-    const b = c.geometry.boundingBox.clone().applyMatrix4(c.matrix);
-    x0 = Math.min(x0, b.min.x); x1 = Math.max(x1, b.max.x); z0 = Math.min(z0, b.min.z); z1 = Math.max(z1, b.max.z); haut = Math.max(haut, b.max.y);
+    const b = c.geometry.boundingBox.clone().applyMatrix4(rel.multiplyMatrices(inv, c.matrixWorld));
+    x0 = Math.min(x0, b.min.x); x1 = Math.max(x1, b.max.x); z0 = Math.min(z0, b.min.z); z1 = Math.max(z1, b.max.z);
+    haut = Math.max(haut, b.max.y); bas = Math.min(bas, b.min.y);
   });
-  const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, rayon = Math.min(x1 - x0, z1 - z0) * 0.36;
+  const larg = Math.min(x1 - x0, z1 - z0), h = haut - bas;
+  const haute = h > larg * 0.9;   // une tour plutôt qu'un paysage : oiseaux et vent répartis sur la hauteur
+  const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, rayon = larg * (haute ? 0.42 : 0.36);
+  const k = Math.max(1, larg / 104);   // sur un grand site (maquette plus réduite), oiseaux et traînées grossissent d'autant
 
   const geo = pts => { const g = new Geo(); g.setAttribute('position', new Attr(new Float32Array(pts), 3)); g.computeVertexNormals(); return g; };
-  const e = ENVERGURE / 2;
+  const e = ENVERGURE * k / 2;
   const geoCorps = geo([0, 0, e * 0.45, -e * 0.07, 0, -e * 0.35, e * 0.07, 0, -e * 0.35,  0, 0, e * 0.45, 0, e * 0.06, -e * 0.3, -e * 0.07, 0, -e * 0.35]);
   const geoAileG = geo([0, 0, e * 0.15, 0, 0, -e * 0.2, -e, 0, -e * 0.08]);
   const geoAileD = geo([0, 0, e * 0.15, e, 0, -e * 0.08, 0, 0, -e * 0.2]);
@@ -74,7 +82,7 @@ export function animerMaquette(mv) {
 
   const volees = [];
   for (let v = 0; v < VOLEES; v++) {
-    const groupe = { phase: v * Math.PI, vitesse: 0.075 + v * 0.02, sens: v % 2 ? -1 : 1, alt: haut + 10 + v * 7, oiseaux: [] };
+    const groupe = { phase: v * Math.PI, vitesse: 0.075 + v * 0.02, sens: v % 2 ? -1 : 1, alt: haute ? bas + h * (0.45 + 0.2 * v) : haut + 10 + v * 7, oiseaux: [] };
     for (let i = 0; i < OISEAUX; i++) {
       const b = new Objet(), corps = new Mesh(geoCorps, mat), g = new Mesh(geoAileG, mat), d = new Mesh(geoAileD, mat);
       [corps, g, d].forEach(m => { m.castShadow = false; m.receiveShadow = false; b.add(m); });
@@ -85,7 +93,7 @@ export function animerMaquette(mv) {
   }
 
   // 3. les traînées de vent : de fins rubans blancs qui glissent dans le sens du vent
-  const N = 90, L = (x1 - x0) * 0.7;
+  const N = 90, L = (x1 - x0) * (haute ? 0.9 : 0.7);
   const trainees = [];
   for (let k = 0; k < TRAINEES; k++) {
         const pts = [], av = [], cote = [], idx = [];
@@ -99,7 +107,7 @@ export function animerMaquette(mv) {
       const p = pts[i], q = pts[Math.min(N - 1, i + 1)], o = pts[Math.max(0, i - 1)];
       let tx = q[0] - o[0], tz = q[2] - o[2]; const n = Math.hypot(tx, tz) || 1; tx /= n; tz /= n;
       // le ruban est incliné : visible d'en haut comme de côté
-      const sx = -tz * 0.92, sy = 0.4, sz = tx * 0.92, w = LARGEUR_TRAINEE / 2;
+      const sx = -tz * 0.92, sy = 0.4, sz = tx * 0.92, w = LARGEUR_TRAINEE * k / 2;
       pos.push(p[0] + sx * w, p[1] + sy * w, p[2] + sz * w, p[0] - sx * w, p[1] - sy * w, p[2] - sz * w);
       const u = i / (N - 1); av.push(u, u); cote.push(0, 1);
       if (i < N - 1) { const j = i * 2; idx.push(j, j + 1, j + 2, j + 1, j + 3, j + 2); }
@@ -126,7 +134,8 @@ export function animerMaquette(mv) {
     trainees.push({ ruban, avance, duree: 5 + Math.random() * 3, attente: Math.random() * 6, debut: 0, en: false });
   }
   const placer = tr => {
-    tr.ruban.position.set(x0 - L * 0.1 + Math.random() * (x1 - x0 - L * 0.6), haut - 10 + Math.random() * 12, z0 + 8 + Math.random() * (z1 - z0 - 16));
+    if (haute) tr.ruban.position.set(cx - L * (0.3 + Math.random() * 0.4), bas + h * (0.12 + Math.random() * 0.78), cz + (Math.random() - 0.5) * larg * 0.6);
+    else tr.ruban.position.set(x0 - L * 0.1 + Math.random() * (x1 - x0 - L * 0.6), haut - 10 + Math.random() * 12, z0 + 8 + Math.random() * (z1 - z0 - 16));
   };
   trainees.forEach(placer);
 

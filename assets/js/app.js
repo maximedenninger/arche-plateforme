@@ -691,7 +691,7 @@ function vueMaquette(p) {
       <button class="btn-rond" id="ar" aria-label="Voir en réalité augmentée" hidden>${ic('realite_augmentee')}</button>
       <button class="btn-rond" id="quitter-camera" aria-label="Quitter la vue caméra" hidden>${ic('fermer')}</button>
     </div>
-    <p class="echelle-note">Maquette au ${p.echelleMaquette}, socle de 40 cm. Le bâtiment n'est pas représenté à taille réelle.</p>
+    <p class="echelle-note">Maquette au ${p.echelleMaquette}, socle de ${p.socle || '40 cm'}. Le bâtiment n'est pas représenté à taille réelle.</p>
   </main>`;
   const mv = document.getElementById('mv');
   const panneau = document.getElementById('panneau');
@@ -769,7 +769,7 @@ function vueMaquette(p) {
         ${guide ? `<button class="btn ${ar ? 'btn--contour' : ''}" id="commencer">Commencer la visite guidée ${ic('suivant')}</button>`
                 : `<a class="btn ${ar ? 'btn--contour' : ''}" href="#/lieu/${p.id}/fin">Terminer la visite ${ic('suivant')}</a>`}
         ${ar && ios ? `<p class="note" style="margin-top:8px">Sur iPhone, la réalité augmentée montre la maquette seule : les points d'intérêt se découvrent ici, en 3D.</p>` : ''}
-        <p class="note">Maquette au ${p.echelleMaquette}, socle de 40 cm. Le bâtiment n'est pas représenté à taille réelle.</p>`;
+        <p class="note">Maquette au ${p.echelleMaquette}, socle de ${p.socle || '40 cm'}. Le bâtiment n'est pas représenté à taille réelle.</p>`;
       panneau.querySelector('#placer')?.addEventListener('click', lancerAR);
       panneau.querySelector('#poignee').addEventListener('click', () => panneau.classList.toggle('replie'));
       panneau.querySelector('#commencer')?.addEventListener('click', () => { etat = 'point'; idx = 0; onglet = 'echelle'; versPoint(0); rendu(); });
