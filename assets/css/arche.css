@@ -359,6 +359,7 @@ button.poignee { display:block; width:60px; height:20px; margin:-4px auto 8px; b
 .couche { will-change:transform; transform:translate3d(0,0,0) scale(1.1); backface-visibility:hidden; }
 .couche picture { display:block; width:100%; height:100%; }
 .couche img { width:100%; height:100%; object-fit:cover; object-position:50% 60%; }
+@media (min-aspect-ratio: 4/5) { .couche img { object-position:50% 14%; } }   /* écran large : on cadre les corolles */
 .mot-geant { display:flex; align-items:flex-start; justify-content:center; padding-top:calc(var(--haut) + 21svh); }
 .mot-geant img { width:min(62%, 300px); height:auto; object-fit:contain; opacity:.96; filter:drop-shadow(0 4px 28px rgba(60,40,10,.35)) drop-shadow(0 1px 2px rgba(60,40,10,.25)); }
 .flotte img { animation:flotte 7s ease-in-out infinite; }

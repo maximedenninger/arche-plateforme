@@ -212,13 +212,13 @@ function vueAccueil() {
   </header>
   <section class="hero-par" id="hero" aria-label="ARCHE">
     <div class="couches" aria-hidden="true">
-      <div class="couche" data-v="0.08"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_0_hd.webp"><img src="assets/img/parallaxe/couche_0.webp" alt=""></picture></div>
-      <div class="couche" data-v="0.18"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_1_hd.webp"><img src="assets/img/parallaxe/couche_1.webp" alt=""></picture></div>
+      <div class="couche" data-v="0.08"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_0_hd.webp"><img src="assets/img/parallaxe/falaise_0.webp" alt=""></picture></div>
+      <div class="couche" data-v="0.18"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_1_hd.webp"><img src="assets/img/parallaxe/falaise_1.webp" alt=""></picture></div>
       <div class="couche mot-geant" data-v="0.28"><img src="assets/logo/ARCHE_logotype_white.svg" alt=""></div>
-      <div class="couche flotte lent" data-v="0.34"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_2_hd.webp"><img src="assets/img/parallaxe/couche_2.webp" alt=""></picture></div>
-      <div class="couche flotte" data-v="0.5"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_3_hd.webp"><img src="assets/img/parallaxe/couche_3.webp" alt=""></picture></div>
-      <div class="couche" data-v="0.68"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_4_hd.webp"><img src="assets/img/parallaxe/couche_4.webp" alt=""></picture></div>
-      <div class="couche premier" data-v="1"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/couche_5_hd.webp"><img src="assets/img/parallaxe/couche_5.webp" alt=""></picture></div>
+      <div class="couche flotte lent" data-v="0.34"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_2_hd.webp"><img src="assets/img/parallaxe/falaise_2.webp" alt=""></picture></div>
+      <div class="couche flotte" data-v="0.5"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_3_hd.webp"><img src="assets/img/parallaxe/falaise_3.webp" alt=""></picture></div>
+      <div class="couche" data-v="0.68"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_4_hd.webp"><img src="assets/img/parallaxe/falaise_4.webp" alt=""></picture></div>
+      <div class="couche premier" data-v="1"><picture><source media="(min-width:700px)" srcset="assets/img/parallaxe/falaise_5_hd.webp"><img src="assets/img/parallaxe/falaise_5.webp" alt=""></picture></div>
     </div>
     <div class="hero-texte">
       <p class="surtitre">Architectures des futurs possibles</p>
@@ -235,7 +235,7 @@ function vueAccueil() {
     <section class="bloc" id="projet">
       <p class="surtitre">ARCHE</p>
       <h2 class="titre manifeste">L'architecture de demain s'imagine aujourd'hui. <em>ARCHE la rend visible.</em></h2>
-      <p class="texte">Des collectifs d'architectes imaginent des villes suspendues, des serres habitées, des quartiers en terre crue. Ces <b>architectures spéculatives</b> ne sont pas faites pour être construites demain : elles posent une question sur notre façon d'habiter.</p>
+      <p class="texte">Des collectifs d'architectes imaginent des tours-jardins, des maisons accrochées aux falaises, des villages sous les collines. Ces <b>architectures spéculatives</b> ne sont pas faites pour être construites demain : elles posent une question sur notre façon d'habiter.</p>
       <p class="texte">ARCHE les installe partout en France, à l'endroit même qu'elles imaginent transformer : sur une place, dans une gare, pendant un festival. On scanne, on explore la maquette sur son téléphone, on se fait son avis.</p>
       <ul class="chiffres">
         <li><b>${c.lieux}</b><span>lieux imaginés</span></li>
