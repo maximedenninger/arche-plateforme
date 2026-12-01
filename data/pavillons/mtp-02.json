@@ -1,105 +1,105 @@
 {
   "code": "MTP-02",
   "modele": "models/pavillon_02.glb",
-  "echelleMaquette": "1/1 000",
+  "echelleMaquette": "1/600",
   "galerie": [
     {
-      "image": "assets/img/galerie/17_serre_geante_avec_arbres.webp",
-      "legende": "Une nef de verre qui abrite une forêt"
+      "image": "assets/img/galerie/30_maisons_accrochees_a_la_falaise.webp",
+      "legende": "Des maisons accrochées à la falaise"
     },
     {
-      "image": "assets/img/galerie/18_grande_serre_plantee.webp",
-      "legende": "Les cultures montent en gradins sous le verre"
+      "image": "assets/img/galerie/31_grande_corolle_eclairee.webp",
+      "legende": "La grande corolle, ouverte sur la vallée"
     },
     {
-      "image": "assets/img/galerie/12_pavillon_bulle_en_verre.webp",
-      "legende": "Des bulles de verre pour se réunir"
+      "image": "assets/img/galerie/32_jardin_et_bassin_suspendus.webp",
+      "legende": "Un jardin et un bassin au-dessus du vide"
     },
     {
-      "image": "assets/img/galerie/20_bulle_en_verre_au_soleil.webp",
-      "legende": "La lumière traverse tout le bâtiment"
+      "image": "assets/img/galerie/33_foret_sous_les_maisons.webp",
+      "legende": "En dessous, la forêt reste intacte"
     }
   ],
   "vueGlobale": {
-    "orbite": "35deg 65deg 1.1m",
-    "cible": "0m 0.13m 0m"
+    "orbite": "0deg 75deg 1.2m",
+    "cible": "0m 0.18m 0m"
   },
   "points": [
     {
-      "nom": "La nef de verre",
-      "image": "assets/img/galerie/18_grande_serre_plantee.webp",
-      "position": "-0.06m 0.26m 0.04m",
+      "nom": "La grande corolle",
+      "image": "assets/img/galerie/31_grande_corolle_eclairee.webp",
+      "position": "0.0087m 0.287m 0.024m",
+      "normale": "-0.227m 0.919m 0.322m",
+      "orbite": "0deg 62deg 0.28m",
+      "cible": "0.005m 0.27m 0.02m",
+      "onglets": {
+        "echelle": {
+          "titre": "Une maison de 46 m de large",
+          "texte": "Des plateaux en forme de corolle s’empilent contre la roche. Chaque étage s’ouvre sur la vallée par une grande baie vitrée.",
+          "comparer": {
+            "humain": "1,7 m",
+            "objet": "La grande corolle : 46 m de large"
+          }
+        },
+        "usage": {
+          "titre": "Une maison partagée",
+          "texte": "Salons, cuisine et ateliers sont communs : on y vit ensemble, face à toute la vallée."
+        },
+        "message": {
+          "titre": "Habiter le vide",
+          "texte": "Et si une paroi de roche devenait un lieu de vie ?"
+        }
+      }
+    },
+    {
+      "nom": "Le jardin suspendu",
+      "image": "assets/img/galerie/32_jardin_et_bassin_suspendus.webp",
+      "position": "-0.021m 0.2275m 0.019m",
       "normale": "0m 1m 0m",
-      "orbite": "25deg 45deg 0.75m",
-      "cible": "-0.06m 0.26m 0.04m",
+      "orbite": "10deg 50deg 0.22m",
+      "cible": "-0.02m 0.225m 0.017m",
       "onglets": {
         "echelle": {
-          "titre": "Une serre de 300 m",
-          "texte": "La nef couvre toute la longueur du jardin : 300 m de long, 170 m de haut au faîtage.",
+          "titre": "À 120 m au-dessus des arbres",
+          "texte": "Une grande terrasse plantée, avec son bassin, avance au-dessus du vide.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "La nef : 170 m de haut, soit un immeuble de 50 étages"
+            "objet": "La terrasse : 120 m au-dessus de la forêt"
           }
         },
         "usage": {
-          "titre": "Un climat doux toute l’année",
-          "texte": "Le verre capte la chaleur du soleil l’hiver et s’ouvre l’été pour laisser passer l’air."
+          "titre": "La cour du village",
+          "texte": "On s’y baigne, on y cultive, on s’y retrouve : c’est la place publique des maisons de la falaise."
         },
         "message": {
-          "titre": "Habiter dans un jardin",
-          "texte": "Et si l’on vivait à l’intérieur d’un jardin plutôt qu’à côté ?"
+          "titre": "Un jardin malgré tout",
+          "texte": "Et si chaque maison avait un jardin, même accrochée à la roche ?"
         }
       }
     },
     {
-      "nom": "Terrasses cultivées",
-      "image": "assets/img/galerie/06_canaux_et_toits_plantes.webp",
-      "position": "0.04m 0.15m 0.12m",
-      "normale": "0m 0m 1m",
-      "orbite": "10deg 75deg 0.75m",
-      "cible": "0.04m 0.15m 0.12m",
+      "nom": "La forêt intacte",
+      "image": "assets/img/galerie/33_foret_sous_les_maisons.webp",
+      "position": "-0.0964m 0.0848m 0.0161m",
+      "normale": "0.47m 0.76m 0.447m",
+      "orbite": "15deg 80deg 0.6m",
+      "cible": "-0.03m 0.17m 0.03m",
       "onglets": {
         "echelle": {
-          "titre": "Un potager géant partagé",
-          "texte": "Les gradins cultivés produisent une grande partie des légumes des habitants de la serre.",
+          "titre": "Une forêt de 240 m de large",
+          "texte": "Sous les maisons, la forêt reste entière : aucun arbre n’a été coupé pour construire.",
           "comparer": {
             "humain": "1,7 m",
-            "objet": "Les gradins : 3 hectares cultivés"
+            "objet": "La forêt : 240 m de large"
           }
         },
         "usage": {
-          "titre": "Cultiver en bas de chez soi",
-          "texte": "Chaque gradin est entretenu par les habitants. On récolte à 2 minutes de sa porte."
+          "titre": "Des piliers comme des troncs",
+          "texte": "Les maisons reposent sur de fins piliers ancrés dans la roche : au sol, on ne voit presque rien."
         },
         "message": {
-          "titre": "Manger local, vraiment",
-          "texte": "Une ville peut-elle produire une partie de sa propre nourriture ?"
-        }
-      }
-    },
-    {
-      "nom": "Logements en mezzanine",
-      "image": "assets/img/galerie/04_foret_verticale.webp",
-      "position": "0.12m 0.08m -0.03m",
-      "normale": "1m 0m 0m",
-      "orbite": "90deg 78deg 0.75m",
-      "cible": "0.12m 0.08m -0.03m",
-      "onglets": {
-        "echelle": {
-          "titre": "40 logements par mezzanine",
-          "texte": "Les logements sont suspendus le long de la nef, au-dessus des cultures, comme des balcons habités.",
-          "comparer": {
-            "humain": "1,7 m",
-            "objet": "Une mezzanine : 70 m au-dessus du sol"
-          }
-        },
-        "usage": {
-          "titre": "Vivre au-dessus du jardin",
-          "texte": "Les fenêtres donnent sur les arbres. Le filet jaune signale les passerelles qui desservent chaque logement."
-        },
-        "message": {
-          "titre": "Partager un même toit",
-          "texte": "Et si tout un quartier partageait un seul grand toit de verre ?"
+          "titre": "Construire sans abattre",
+          "texte": "Et si on bâtissait au-dessus de la nature plutôt qu’à sa place ?"
         }
       }
     }
@@ -108,22 +108,23 @@
     {
       "icone": "echelle",
       "titre": "Échelle",
-      "texte": "Une nef de verre de 300 m de long."
+      "texte": "Une falaise de 200 m, des maisons à 120 m au-dessus des arbres."
     },
     {
       "icone": "vegetal",
       "titre": "Végétal",
-      "texte": "Des gradins cultivés au cœur de la serre."
+      "texte": "Du lierre sur la roche, un jardin sur chaque terrasse."
     },
     {
       "icone": "usages",
       "titre": "Usages",
-      "texte": "On habite au-dessus de ce que l’on cultive."
+      "texte": "Une grande maison commune, et un hameau sur le plateau."
     },
     {
       "icone": "message",
       "titre": "Message",
-      "texte": "Et si la ville nourrissait ses habitants ?"
+      "texte": "Et si on construisait sans toucher au sol ?"
     }
-  ]
+  ],
+  "socle": "40 cm"
 }

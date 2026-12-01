@@ -269,9 +269,9 @@ function vueAccueil() {
       <div class="h-collant">
         <div class="h-tete"><p class="surtitre">L'architecture spéculative</p><h2 class="titre-2">En 3 idées</h2></div>
         <div class="h-piste">
-          ${[['05_tours_organiques', 'lumiere', '01', 'Imaginer', 'Dessiner un futur possible : plus vert, plus dense, plus juste.'],
-             ['02_ville_vegetale_vue_du_ciel', 'aide', '02', 'Questionner', 'Partir d’un enjeu d’aujourd’hui : climat, logement, ressources.'],
-             ['07_tour_en_bois_couverte_d_arbres', 'maquette', '03', 'Explorer', 'Tourner autour d’une maquette pour comprendre, puis se faire son avis.']]
+          ${[['26_tour_couverte_de_jardins', 'lumiere', '01', 'Imaginer', 'Dessiner un futur possible : plus vert, plus dense, plus juste.'],
+             ['30_maisons_accrochees_a_la_falaise', 'aide', '02', 'Questionner', 'Partir d’un enjeu d’aujourd’hui : climat, logement, ressources.'],
+             ['34_maquette_village_de_domes', 'maquette', '03', 'Explorer', 'Tourner autour d’une maquette pour comprendre, puis se faire son avis.']]
             .map(([img, ico, n, t, d]) => `<article class="h-panneau"><img src="assets/img/galerie/${img}.webp" alt="" loading="lazy"><div class="h-texte"><span class="h-num">${n}</span>${ic(ico)}<h3>${t}</h3><p>${d}</p></div></article>`).join('')}
         </div>
         <div class="h-barre" aria-hidden="true"><i></i></div>
@@ -288,7 +288,7 @@ function vueAccueil() {
         <div class="h-tete"><p class="surtitre">Comment ça marche</p><h2 class="titre-2">Une visite en 4 gestes</h2></div>
         <div class="h-piste">
           ${[['supports/plaque', '01', 'Repère une plaque ARCHE', 'Sur un mur de la ville ou sur un stand, scanne le QR code avec l’appareil photo.'],
-             ['galerie/10_au_dessus_des_nuages', '02', 'Découvre la question', 'Chaque lieu pose un « Et si… » : et si cette place s’élevait au-dessus des nuages ?'],
+             ['galerie/22_domes_de_verre_dans_les_collines', '02', 'Découvre la question', 'Chaque lieu pose un « Et si… » : et si ce quartier se glissait sous des collines habitées ?'],
              ['mode_ar', '03', 'Explore la maquette', 'En 3D ou en réalité augmentée, avec 3 points d’intérêt : l’échelle, l’usage, le message.'],
              ['galerie/21_maquette_et_hologramme', '04', 'Fais-toi ton avis', 'Retiens l’essentiel en une synthèse, puis trouve le lieu suivant sur la carte.']]
             .map(([img, n, t, d]) => `<article class="h-panneau etape"><img src="assets/img/${img}.webp" alt="" loading="lazy"><div class="h-texte"><span class="h-num grand">${n}</span><h3>${t}</h3><p>${d}</p></div></article>`).join('')}
@@ -300,7 +300,7 @@ function vueAccueil() {
       <div class="h-collant">
         <div class="h-tete"><p class="surtitre">Nos dispositifs</p><h2 class="titre-2">Quatre façons de rencontrer ARCHE</h2></div>
         <div class="h-piste">
-          ${[['plateforme', '01', 'La plateforme web', 'Tous les lieux, la carte et les maquettes à explorer en 3D ou en réalité augmentée, sans application.'],
+          ${[['plateforme_2026', '01', 'La plateforme web', 'Tous les lieux, la carte et les maquettes à explorer en 3D ou en réalité augmentée, sans application.'],
              ['ecran', '02', 'L’écran à parallaxe', 'Un écran qui suit le regard : vu de gauche, le lieu d’aujourd’hui ; vu de droite, sa version utopique.'],
              ['depliant', '03', 'Le dépliant', 'À emporter : les lieux de la ville, la carte et ce qu’est l’architecture spéculative.'],
              ['plaque', '04', 'Les plaques QR', 'Posées sur les lieux eux-mêmes, elles ouvrent le projet qui les transforme.']]

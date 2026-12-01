@@ -7,7 +7,7 @@
    Les mouvements sont coupés si la personne a demandé « réduire les animations ».
    ========================================================================= */
 
-const FEUILLAGE = /(feuillage|buisson|palme feuille)/i;   // noms des matériaux qui bougent au vent
+const FEUILLAGE = /(feuillage|buisson|palme feuille|lierre)/i;   // noms des matériaux qui bougent au vent
 const VENT = 0.3;          // amplitude du vent, en mètres (échelle réelle du modèle)
 const VOLEES = 2;           // nombre de groupes d'oiseaux
 const OISEAUX = 5;          // oiseaux par groupe
